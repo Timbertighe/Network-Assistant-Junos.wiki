@@ -1,5 +1,13 @@
 # Junos Plugin Changelog
 
+## 0.1.3
+### General
+    Moved the plugin into its own github repository
+    Added a time to log filenames, so multiple logs can be generated in one day
+
+### Bug Fixes
+    Removed ASCII encoding on the FTP file copy commands, as these caused problems with Junos
+
 
 ## 0.1.2
 ### General Improvements
