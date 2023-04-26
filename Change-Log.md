@@ -1,12 +1,17 @@
 # Junos Plugin Changelog
 
-## 0.1.3
+## April 2023
 ### General
-    Moved the plugin into its own github repository
-    Added a time to log filenames, so multiple logs can be generated in one day
+    Moved the plugin into its own GitHub repository
+    Added a time to log filenames so that multiple logs can be generated in one day
 
 ### Bug Fixes
+#### FTP
     Removed ASCII encoding on the FTP file copy commands, as these caused problems with Junos
+
+#### RSI log generation (Issue #1)
+    Modified the NETCONF module, to optionally take 'timeout' as a parameter when sending shell commands
+    This means that long-running processes, like RSI generation, will not be cut off early
 
 
 ## 0.1.2
